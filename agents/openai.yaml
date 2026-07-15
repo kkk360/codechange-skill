@@ -1,0 +1,4 @@
+interface:
+  display_name: "Code Change"
+  short_description: "Review changes with concrete delivery evidence."
+  default_prompt: "Use $codechange to review the current changes and separate verified facts from evidence gaps."
